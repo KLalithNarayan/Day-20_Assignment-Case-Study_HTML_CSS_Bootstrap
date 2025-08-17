@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register — Community Fest 2025</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-grad">
+  <header class="navbar navbar-expand-lg sticky-top bg-glass shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <span class="brand-badge">CF</span>
+        <span>Community Fest 2025</span>
+      </a>
+      <nav class="ms-auto">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card bg-glass border-0 shadow-xl rounded-4">
+            <div class="card-body p-4 p-lg-5">
+              <h1 class="h3 fw-bold mb-4 text-gradient">Event Registration</h1>
+              <form novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" name="name" placeholder="Your name" required minlength="2">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" name="email" placeholder="you@example.com" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Phone</label>
+                    <input type="tel" class="form-control" name="phone" placeholder="+91 98765 43210" pattern="\+?\d[\d\s\-]{7,}" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">City</label>
+                    <input type="text" class="form-control" name="city" placeholder="Your city" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Ticket Type</label>
+                    <select class="form-select" name="ticket" required>
+                      <option value="" selected disabled>Choose...</option>
+                      <option>General Admission (Free)</option>
+                      <option>VIP Lounge</option>
+                      <option>Workshop Pass</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Attendance</label>
+                    <div class="d-flex gap-3">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="day" id="full" value="full" required>
+                        <label class="form-check-label" for="full">Full Day</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="day" id="half" value="half">
+                        <label class="form-check-label" for="half">Half Day</label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Address</label>
+                    <textarea class="form-control" name="address" rows="3" placeholder="House No, Street, Area" required></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="terms" required>
+                      <label class="form-check-label" for="terms">I agree to the terms and privacy policy</label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="d-flex gap-3 mt-4">
+                  <button type="submit" class="btn btn-primary rounded-pill px-4">Submit</button>
+                  <button type="reset" class="btn btn-outline-light rounded-pill px-4">Clear</button>
+                </div>
+
+                <p class="small text-muted mt-3">* This form uses HTML5 validation only (no JavaScript).</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-5 bg-glass-strong border-top border-light-subtle">
+    <div class="container text-center">
+      <p class="small opacity-75 mb-0">© 2025 Community Fest</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
